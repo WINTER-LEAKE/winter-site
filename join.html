@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<meta name="googlebot" content="notranslate">
+<meta http-equiv="Content-Language" content="en">
+<title>Join the WINTER Discord</title>
+<meta name="description" content="Join the WINTER Discord server with one approval on Discord. No password, no bot commands.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/png" href="winter-w.png">
+<style>
+:root{color-scheme:dark;--bg:#050505;--card:#151515;--line:#2c2c2c;--text:#f5f5f5;--muted:#8d8d8d;--soft:#d4d4d4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Courier New',Courier,monospace;line-height:1.65;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(680px 460px at 50% -10%,rgba(255,255,255,.075),transparent 62%),radial-gradient(520px 320px at 88% 6%,rgba(255,255,255,.03),transparent 60%),linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:auto,auto,64px 64px,64px 64px;background-position:center,center,center top,center top}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(130% 100% at 50% 35%,transparent 45%,rgba(0,0,0,.6) 100%)}
+a{color:#e8e8e8}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.top{max-width:980px;width:100%;margin:0 auto;padding:26px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:14px}
+.brand img{height:30px;width:auto;display:block;filter:drop-shadow(0 4px 6px rgba(0,0,0,.7))}
+.top nav a{color:var(--muted);text-decoration:none;font-size:13px;margin-left:22px;letter-spacing:.08em}
+.top nav a:hover{color:#fff}
+.top nav a[aria-current]{color:#fff}
+main{flex:1;max-width:980px;width:100%;margin:0 auto;padding:18px 24px 72px;display:flex;align-items:center;justify-content:center}
+.hero{position:relative;padding:20px 0 30px;text-align:center;max-width:820px;margin:0 auto;animation:rise .7s cubic-bezier(.2,.7,.3,1) both}
+.hero::before{content:"";position:absolute;left:50%;top:-70px;width:min(760px,110vw);height:460px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,255,255,.075),transparent 72%);pointer-events:none;z-index:-1}
+.kicker{display:inline-flex;align-items:center;gap:10px;margin:0;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.kicker::before,.kicker::after{content:"";width:46px;height:1px;display:block}
+.kicker::before{background:linear-gradient(90deg,transparent,#3d3d3d)}
+.kicker::after{background:linear-gradient(90deg,#3d3d3d,transparent)}
+.kicker .dot{width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.75);margin-left:8px}
+h1{font-size:clamp(40px,7.4vw,74px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 22px;font-weight:800;background:linear-gradient(180deg,#fff 0%,#fff 38%,#adadad);-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:uppercase}
+.lead{font-size:clamp(14px,2.1vw,17px);color:var(--soft);margin:0 auto;max-width:720px}
+.lead strong{color:#fff}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:32px 0 0}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:66px;padding:12px 24px;border-radius:13px;background:linear-gradient(180deg,#171717,#101010);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.06em;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 10px 30px rgba(0,0,0,.45);transition:transform .22s cubic-bezier(.2,.7,.3,1),background .2s ease,border-color .2s ease,box-shadow .22s ease}
+.btn:hover{background:linear-gradient(180deg,#1e1e1e,#141414);border-color:#3a3a3a;transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 16px 40px rgba(0,0,0,.55)}
+.btn:active{transform:translateY(0)}
+.btn.primary{background:linear-gradient(180deg,#ffffff,#e9e9e9);color:#0b0b0b;border-color:#fff;box-shadow:0 10px 34px rgba(255,255,255,.1)}
+.btn.primary:hover{background:linear-gradient(180deg,#ffffff,#f2f2f2);border-color:#fff;box-shadow:0 18px 46px rgba(255,255,255,.17)}
+.btn .bi{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .22s ease}
+.btn .bi.fill{fill:currentColor;stroke:none;width:21px;height:21px}
+.btn.primary:hover .bi{transform:translateY(2px)}
+.btn .tx{display:flex;flex-direction:column;align-items:flex-start;gap:1px;line-height:1.25}
+.btn small{font-weight:500;font-size:10.5px;color:var(--muted);letter-spacing:.1em}
+.btn.primary small{color:#6a6a6a}
+body{overflow-x:hidden}
+.msg{max-width:640px;margin:26px auto 0;padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:var(--card);text-align:left;font-size:13px;color:var(--soft);line-height:1.55;display:flex;gap:14px;align-items:flex-start}
+.msg[hidden]{display:none}
+.msg .tag{flex:none;border:1px solid #4a4a4a;border-radius:6px;padding:2px 7px;font-size:10px;letter-spacing:.14em;color:var(--muted);margin-top:1px}
+.msg.bad .tag{border-style:dashed}
+.msg strong{display:block;color:var(--text);font-size:13.5px;letter-spacing:.03em;margin-bottom:2px}
+.msg p{margin:0;color:var(--muted)}
+.notes{max-width:640px;margin:30px auto 0;padding:0;list-style:none;text-align:left;display:grid;gap:10px;font-size:12.5px;color:var(--muted)}
+.notes li{position:relative;padding-left:20px}
+.notes li::before{content:"";position:absolute;left:2px;top:.66em;width:5px;height:5px;border-radius:50%;background:#6a6a6a}
+.notes strong{color:var(--soft);font-weight:700}
+.meta{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:12px;margin:26px 0 0;letter-spacing:.08em;text-transform:uppercase}
+.meta span+span::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:#5a5a5a;margin-right:9px;vertical-align:middle}
+.alt{color:var(--muted);font-size:11px;letter-spacing:.08em;margin:16px 0 0;text-transform:uppercase}
+.alt a{color:#cfcfcf}
+::selection{background:#f5f5f5;color:#111}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}.btn{transition:none}.btn .bi{transition:none}}
+@media(max-width:720px){.hero{padding-top:10px}.top{padding-top:18px}.top nav a{margin-left:14px}main{padding-bottom:52px}.btn{padding:12px 20px}}
+@media(max-width:560px){.actions{flex-direction:column;align-items:stretch}.btn{width:100%;justify-content:flex-start;padding-left:22px}.hero::before{height:340px;top:-30px}.top nav a{margin-left:12px;font-size:12px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="winter-w.png" alt="" width="30" height="30">WINTER</a>
+  <nav><a href="index.html">Home</a><a href="download.html">Downloads</a><a href="join.html" aria-current="page">Discord</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <p class="kicker"><span class="dot"></span>COMMUNITY ACCESS</p>
+    <h1>Join Discord</h1>
+    <p class="lead">Open the invite and accept it in Discord. No password, no bot commands &mdash; and nothing about you is stored.</p>
+    <div class="actions">
+      <a class="btn primary" id="joinBtn" href="https://discord.gg/VesvKNVhMX">
+        <svg class="bi fill" viewBox="0 0 127.14 96.36" aria-hidden="true"><path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>
+        <span class="tx"><span id="joinLabel">Open Discord invite</span><small id="joinSub">SERVER INVITE</small></span>
+      </a>
+      
+    </div>
+    <div class="msg" id="msg" role="status" aria-live="polite" hidden>
+      <span class="tag" id="msgTag">OK</span>
+      <div><strong id="msgTitle"></strong><p id="msgText"></p></div>
+    </div>
+    <ul class="notes">
+      <li>The invite opens in the Discord app, or in your browser if you do not have it installed.</li>
+      <li>You sign in to Discord itself. This page never sees your password or token.</li>
+      <li>Nothing is read from your account and nothing is stored on our side.</li>
+      <li>You can leave the server at any time from Discord.</li>
+    </ul>
+    <p class="meta"><span>Discord invite</span><span>No password</span><span>TLS</span></p>
+    <p class="alt">By continuing you agree to <a href="https://discord.com/terms" rel="noopener">Discord Terms</a> and <a href="https://discord.com/privacy" rel="noopener">Privacy Policy</a>.</p>
+  </section>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var dev=q.get('d')||'';
+  var ok=q.get('ok');
+  var err=q.get('e');
+  // The desktop app opens /join?d=<device>. Carry it through the Discord round
+  // trip so the callback can unlock that exact waiting app.
+  if(/^[A-Za-z0-9_-]{8,64}$/.test(dev)){
+    document.getElementById('joinBtn').href='https://discord.gg/VesvKNVhMX';
+  }
+  if(!ok&&!err)return;
+  var good=ok==='joined'||ok==='already';
+  var m;
+  if(ok==='joined')m=['You are in.','Welcome to WINTER. Open Discord and say hi.'];
+  else if(ok==='already')m=['Already a member.','This Discord account is already in the WINTER server.'];
+  else if(err==='denied')m=['Cancelled.','You declined on Discord. Nothing was changed.'];
+  else if(err==='config')m=['Auto-join is offline.','The Discord setup is not finished yet. Use the invite link instead.'];
+  else if(err==='state')m=['Link expired.','That approval link is no longer valid. Start again from this page.'];
+  else if(err==='exchange')m=['Discord sign-in failed.','Discord did not finish the authorization. Try again.'];
+  else if(err==='scope')m=['Permission missing.','Discord did not grant the join permission. Try again and approve every requested scope.'];
+  else if(err==='perms')m=['Server cannot add you.','The WINTER bot is missing the Create Invite permission. Use the invite link for now.'];
+  else if(err==='guild')m=['Server unavailable.','The WINTER bot is not in the server right now. Use the invite link for now.'];
+  else if(err==='banned')m=['Join blocked.','This Discord account cannot join the WINTER server.'];
+  else if(err==='rate')m=['Too many attempts.','Wait a few minutes, then try again.'];
+  else m=['Join failed.','Discord did not complete the request. Try again or use the invite link.'];
+  document.getElementById('msgTag').textContent=good?'OK':'ERR';
+  document.getElementById('msgTitle').textContent=m[0];
+  document.getElementById('msgText').textContent = m[1] +
+    (good && /^[A-Za-z0-9_-]{8,64}$/.test(dev) ? ' Return to Chess Auto — it unlocks by itself.' : '');
+  var box=document.getElementById('msg');
+  box.className='msg '+(good?'good':'bad');
+  box.hidden=false;
+  if(good){
+    var b=document.getElementById('joinBtn');
+    b.href='https://discord.gg/VesvKNVhMX';
+    document.getElementById('joinLabel').textContent='Open Discord';
+    document.getElementById('joinSub').textContent='SERVER / OPEN';
+  }
+  try{history.replaceState(null,'',location.pathname)}catch(e){}
+})();
+</script>
+</body>
+</html>
