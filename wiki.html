@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<meta name="googlebot" content="notranslate">
+<meta http-equiv="Content-Language" content="en">
+<title>Winter Leake &mdash; WINTER PROJECT Wiki</title>
+<meta name="description" content="Who Winter Leake is, what WINTER PROJECT builds: security tools, game tooling and Windows utilities. English and Thai.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/png" href="winter-w.png">
+<style>
+:root{color-scheme:dark;--bg:#050505;--card:#0e0e0e;--line:#262626;--line-soft:#1b1b1b;--text:#f4f4f4;--soft:#d2d2d2;--body:#c2c2c2;--muted:#9a9a9a;--dim:#7d7d7d;--max:1080px;--read:700px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Courier New',Courier,monospace;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(760px 500px at 50% -12%,rgba(255,255,255,.07),transparent 62%),linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px);background-size:auto,64px 64px,64px 64px;background-position:center,center top,center top}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(120% 100% at 50% 30%,transparent 50%,rgba(0,0,0,.55) 100%)}
+a{color:#ededed}
+::selection{background:#f4f4f4;color:#111}
+:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:4px}
+.top{max-width:var(--max);width:100%;margin:0 auto;padding:24px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:.875rem}
+.brand img{height:30px;width:auto;display:block;filter:drop-shadow(0 4px 6px rgba(0,0,0,.7))}
+.top nav{display:flex;gap:20px;flex-wrap:wrap}
+.top nav a{color:var(--muted);text-decoration:none;font-size:.75rem;letter-spacing:.1em;padding:4px 0}
+.top nav a:hover{color:#fff}
+.top nav a[aria-current]{color:#fff;box-shadow:0 2px 0 0 #fff}
+.wrap{max-width:var(--max);width:100%;margin:0 auto;padding:8px 24px 40px}
+.hero{max-width:var(--read);padding:24px 0 32px;animation:rise .6s cubic-bezier(.2,.7,.3,1) both}
+.kicker{margin:0;color:var(--muted);font-size:.6875rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.kicker span{display:inline-block;width:7px;height:7px;background:#fff;margin-right:9px;vertical-align:2px}
+h1{font-size:clamp(2.375rem,6.6vw,4rem);line-height:1;letter-spacing:-.02em;margin:16px 0 18px;font-weight:800;text-transform:uppercase}
+.hero .lead{margin:0;color:var(--soft);font-size:.9375rem;line-height:1.72;max-width:640px}
+.hero .lead strong{color:#fff}
+.lang{display:inline-flex;margin-top:24px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0a0a0a}
+.lang button{appearance:none;border:0;background:transparent;color:var(--muted);font-family:inherit;font-size:.75rem;font-weight:700;letter-spacing:.14em;padding:0 20px;min-height:44px;cursor:pointer;transition:background .15s ease,color .15s ease}
+.lang button+button{border-left:1px solid var(--line)}
+.lang button:hover{color:#fff;background:#151515}
+.lang button[aria-pressed="true"]{background:#f4f4f4;color:#0a0a0a}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin:24px 0 0;padding:0;list-style:none;color:var(--dim);font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase}
+.meta li{display:flex;align-items:center;gap:8px}
+.meta li+li::before{content:"";width:3px;height:3px;border-radius:50%;background:#4a4a4a}
+.layout{display:grid;grid-template-columns:196px minmax(0,1fr);gap:48px;align-items:start;margin-top:6px}
+.toc{position:sticky;top:86px;padding-top:8px}
+.toc p{margin:0 0 12px;color:var(--dim);font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase}
+.toc nav{display:flex;flex-direction:column;gap:2px;border-left:1px solid var(--line-soft)}
+.toc a{color:var(--muted);text-decoration:none;font-size:.75rem;line-height:1.45;padding:8px 0 8px 16px;border-left:2px solid transparent;margin-left:-1px}
+.toc a:hover{color:#fff;border-left-color:#5a5a5a}
+.toc a.on{color:#fff;border-left-color:#fff}
+article{max-width:var(--read);min-width:0}
+article[hidden]{display:none}
+article section{padding:32px 0 8px;border-top:1px solid var(--line-soft)}
+article section:first-child{border-top:0;padding-top:4px}
+h2{display:flex;align-items:baseline;gap:12px;margin:0 0 16px;font-size:1.1875rem;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;font-weight:800}
+h2 .num{flex:none;color:var(--dim);font-size:.6875rem;letter-spacing:.14em}
+h3{margin:24px 0 6px;font-size:.875rem;letter-spacing:.1em;text-transform:uppercase;color:#fff}
+p{margin:0 0 16px;color:var(--body);font-size:.875rem;line-height:1.78}
+strong{color:#fff;font-weight:700}
+em{color:var(--soft);font-style:italic}
+ul,ol{margin:0 0 16px;padding:0;list-style:none}
+li{position:relative;padding-left:20px;margin:0 0 8px;color:var(--body);font-size:.875rem;line-height:1.72}
+li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;background:#6f6f6f}
+ul.check li::before{content:"";top:.62em;width:7px;height:7px;border:1px solid #7a7a7a;background:transparent}
+.quote{margin:18px 0;padding:14px 0 14px 18px;border-left:2px solid #3a3a3a;color:var(--soft);font-size:.9375rem;line-height:1.7}
+.faq{border-top:1px solid var(--line-soft)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 24px 16px 0;position:relative;color:var(--text);font-size:.8125rem;font-weight:700;letter-spacing:.03em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:2px;top:11px;color:var(--muted);font-size:1.125rem;font-weight:400}
+.faq details[open] summary::after{content:"\2212"}
+.faq .a{padding:0 24px 16px 0;color:var(--body);font-size:.8125rem;line-height:1.72}
+.faq .a p{margin:0;font-size:.8125rem}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 4px}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(180deg,#141414,#0d0d0d);color:var(--text);text-decoration:none;font-size:.75rem;font-weight:700;letter-spacing:.08em;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+.links a:hover{border-color:#454545;background:linear-gradient(180deg,#1b1b1b,#121212);transform:translateY(-1px)}
+.links a.primary{background:#f4f4f4;color:#0a0a0a;border-color:#f4f4f4}
+.links a.primary:hover{background:#fff}
+.links svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.note{margin:16px 0 8px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--muted);font-size:.75rem;line-height:1.65}
+.note b{color:var(--soft);letter-spacing:.04em}
+.foot{max-width:var(--max);margin:0 auto;padding:24px 24px 48px;border-top:1px solid var(--line-soft);color:var(--dim);font-size:.6875rem;letter-spacing:.1em;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;text-transform:uppercase}
+.foot a{color:var(--muted);text-decoration:none;display:inline-block;padding:8px 0}
+.foot a:hover{color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero{animation:none}.links a{transition:none}}
+@media(max-width:900px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:0}
+  .toc{position:static;padding:0 0 18px;border-bottom:1px solid var(--line-soft);margin-bottom:8px}
+  .toc p{margin-bottom:8px}
+  .toc nav{flex-direction:row;flex-wrap:wrap;gap:6px;border-left:0}
+  .toc a{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:0;font-size:.6875rem}
+  .toc a:hover{border-color:#5a5a5a}
+  .toc a.on{background:#f4f4f4;color:#0a0a0a;border-color:#f4f4f4}
+}
+@media(max-width:620px){
+  .top{padding:16px;gap:10px}
+  .top nav{gap:12px}
+  .top nav a{font-size:.6875rem;letter-spacing:.06em}
+  .wrap{padding:0 16px 32px}
+  .hero{padding:16px 0 24px}
+  .hero .lead{font-size:.875rem}
+  .layout{gap:0}
+  article section{padding-top:26px}
+  h2{font-size:1rem;gap:12px}
+  p,li{font-size:.875rem}
+  .foot{padding:24px 16px 40px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="winter-w.png" alt="" width="30" height="30">WINTER</a>
+  <nav><a href="index.html">Home</a><a href="download.html">Downloads</a><a href="wiki.html" aria-current="page">Wiki</a><a href="join.html">Discord</a></nav>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="kicker"><span></span>OPERATOR PROFILE</p>
+    <h1>Winter Leake</h1>
+    <p class="lead" data-lang-block="en">I build small, sharp Windows software under the <strong>WINTER PROJECT</strong> name: security tools that remove what other people installed, game tooling for clients I actually use, and utilities that fix one annoying thing properly. This page is the long version &mdash; who I am, what I ship, and how it is made.</p>
+    <p class="lead" data-lang-block="th" hidden>ผมสร้างซอฟต์แวร์ Windows ชิ้นเล็กที่คมและทำงานจริง ภายใต้ชื่อ <strong>WINTER PROJECT</strong> &mdash; เครื่องมือความปลอดภัยที่เก็บกวาดสิ่งที่คนอื่นติดตั้งไว้ เครื่องมือเกมสำหรับไคลเอนต์ที่ผมใช้จริง และยูทิลิตี้ที่แก้เรื่องน่ารำคาญหนึ่งเรื่องให้จบ หน้านี้คือฉบับเต็ม ว่าผมเป็นใคร ส่งอะไรออกมา และมันถูกสร้างอย่างไร</p>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="th" aria-pressed="false">ไทย</button>
+    </div>
+    <ul class="meta" data-lang-block="en"><li>WINTER PROJECT</li><li>Windows 10 / 11</li><li>Solo build</li><li>Updated December 2026</li></ul>
+    <ul class="meta" data-lang-block="th" hidden><li>WINTER PROJECT</li><li>Windows 10 / 11</li><li>ทำคนเดียว</li><li>อัปเดต ธันวาคม 2026</li></ul>
+  </div>
+
+  <div class="layout">
+    <aside class="toc" aria-label="On this page">
+      <p id="tocLabel">On this page</p>
+      <nav id="toc"></nav>
+    </aside>
+
+    <article id="doc-en" lang="en">
+      <section>
+        <h2 id="en-who" data-toc="Who is Winter Leake"><span class="num">01</span>Who is Winter Leake</h2>
+        <p>I am Winter Leake, the developer and owner of WINTER PROJECT. Everything on this site is made by me: the launcher, the security tooling, the Discord client work, the download pages, and the black-and-white interface you are reading now. There is no studio behind it and no team to hand work to.</p>
+        <p>My work sits in three places. <strong>Security:</strong> removing RATs, credential stealers and the mess they leave behind. <strong>Game tooling:</strong> launchers, patches and automation for the clients I use. <strong>Utilities:</strong> the small programs that make a Windows desktop less annoying than it was this morning.</p>
+        <p>I write software the way I want to use it. One clear job per tool. A small window. No account, no onboarding tour, no upsell at the end. If a program cannot explain itself in one line, it is not finished.</p>
+        <p>I also run the WINTER Discord community, where builds land first, bugs get reported, and people ask for the next tool. That server is the support channel &mdash; there is no ticket system and no support email behind it.</p>
+        <p class="quote">&ldquo;A tool should respect the machine it runs on: do the job, leave no trace, and get out of the way.&rdquo;</p>
+      </section>
+
+      <section>
+        <h2 id="en-security" data-toc="Security work"><span class="num">02</span>Security work</h2>
+        <p><strong>WinSec</strong> is the defense side of the project: a Windows tool aimed at remote-access trojans and credential stealers. It is written in Rust, ships as a compact binary, and is built around a simple loop &mdash; find the thing, remove it, show the user exactly what changed.</p>
+        <p>The point is not a wall of graphs. Most people who need WinSec already know something is wrong: the fan never stops, a session drops, a password stops working somewhere. The tool exists to answer three questions quickly: is something here, what is it, and what did it touch.</p>
+        <p>Security work shapes the rest of the site, too. The Discord join flow asks for two scopes and stores no profile. Download pages publish a SHA-256 next to every build. I do not print &ldquo;100% protection&rdquo;, &ldquo;undetectable&rdquo; or &ldquo;military grade&rdquo; anywhere, because no scanner can promise any of those things.</p>
+        <p>WinSec is not an antivirus replacement. It targets a specific class of threats and expects Windows Defender to keep doing its own job alongside it.</p>
+      </section>
+
+      <section>
+        <h2 id="en-games" data-toc="Game tooling"><span class="num">03</span>Game tooling</h2>
+        <p><strong>WINTER Launcher</strong> is the official entry point to the client. It installs, patches and starts the game, keeps older versions side by side, and repairs a broken install without asking for a full reinstall. The patched files are versioned and checksummed like every other artifact on the site.</p>
+        <p><strong>Auto Chess</strong> is automation for chess clients: it plays the board for you. It is honest about what it is &mdash; automation in an online game always carries risk, and accounts do get flagged or banned. Use it on an account you can afford to lose, not on the one you care about.</p>
+        <p><strong>Bot Token Login</strong> is deliberately narrow: it signs a Discord bot client in with a token so you do not have to edit config files by hand. One job, one window.</p>
+      </section>
+
+      <section>
+        <h2 id="en-utilities" data-toc="Convenience utilities"><span class="num">04</span>Convenience utilities</h2>
+        <p><strong>WinFy</strong> is the Spotify edition of the toolkit &mdash; built for people who keep Spotify open all day and want the desktop player to do a little more than it does out of the box. The download page lists exactly what the current build supports, so the page stays the source of truth instead of a feature list that ages badly.</p>
+        <p><strong>WinHop</strong> keeps OpenCode working on the free tier. When the quota says stop, WinHop keeps the editor running so the session does not end in the middle of a file. It is a small helper with one job, and it says so on the tin.</p>
+        <p><strong>Test DDOS</strong> is a static test page, not an attack tool. It exists so layouts, links and status states can be checked on something disposable. Nothing on this site launches traffic at anybody, and I would rather say that plainly than let a name imply otherwise.</p>
+        <p>The rest of the catalogue follows the same rule: if a utility needs a paragraph of explanation before it makes sense, it gets cut down until it does not.</p>
+      </section>
+
+      <section>
+        <h2 id="en-build" data-toc="How it is built"><span class="num">05</span>How it is built</h2>
+        <h3>Stack</h3>
+        <p>Rust for anything that has to be small, fast and hard to break &mdash; WinSec is the clearest example. Electron where the interface is the product: the launchers. Native Windows APIs wherever the operating system has already solved the problem, because wrapping a working API in three layers of abstraction is how tools get slow.</p>
+        <h3>Releases</h3>
+        <p>Versioned filenames are never overwritten. WINTER-Setup-2.3.exe stays 2.3 forever, and a .sha256.txt sits next to it. When a build is replaced, it gets a new name. That rule costs disk space and saves arguments: a checksum either matches the file you downloaded or it does not.</p>
+        <h3>Local first</h3>
+        <p>The tools run on your machine. No telemetry, no account, no background process phoning home to report what you opened. The site itself is a Cloudflare Worker with no tracking script of mine and no third-party fonts.</p>
+        <h3>Design</h3>
+        <p>Black, white and one monospace family. Hierarchy comes from size, weight, spacing and contrast &mdash; not from a colour palette. The site is deliberately accent-free: if something matters, it gets brighter, not a different hue. It also loads fast, which is a feature.</p>
+      </section>
+
+      <section>
+        <h2 id="en-privacy" data-toc="Privacy and trust"><span class="num">06</span>Privacy and trust</h2>
+        <p>The Discord button on the home page leads to an OAuth2 flow, not a password form. Discord shows its own consent screen first. The flow asks for <strong>identify</strong> (your user ID) and <strong>guilds.join</strong> (add you to this one server) and nothing else. The token exchange happens on the API worker; the user token is used once to join and is not stored. Nothing about your profile is saved on this side, and you can leave the server from Discord at any time.</p>
+        <p>If the OAuth setup is unavailable, the page falls back to the normal invite link. No feature of the site requires an account, an email address or a phone number.</p>
+        <p>What you will not find here: invented user counts, fake testimonials, countdown timers, &ldquo;limited slots&rdquo;, or a claim that a scanner catches everything. If a page cannot back a number, the number does not go on the page.</p>
+      </section>
+
+      <section>
+        <h2 id="en-faq" data-toc="FAQ"><span class="num">07</span>FAQ</h2>
+        <div class="faq">
+          <details><summary>Are the tools free?</summary><div class="a"><p>The downloads are free. Some tools need a key to run, and some are limited by what they can do rather than by a price. Nothing here asks for card details.</p></div></details>
+          <details><summary>Do you take requests?</summary><div class="a"><p>Yes, in Discord. A request that solves one clear problem gets built faster than a list of ten. Bring the annoying part, not the feature list.</p></div></details>
+          <details><summary>Is WinSec an antivirus?</summary><div class="a"><p>No. It targets RATs and credential stealers specifically and is meant to run alongside Windows Defender, not replace it.</p></div></details>
+          <details><summary>Can I reupload a build?</summary><div class="a"><p>Link to the download page instead. Reuploaded installers are not mine, I cannot vouch for them, and the checksum on this site will not match a modified copy.</p></div></details>
+          <details><summary>Why is everything black and white?</summary><div class="a"><p>Because hierarchy should survive without colour, because it is readable at 3 a.m., and because it loads in one request. It is a design decision, not a missing stylesheet.</p></div></details>
+          <details><summary>Where are the checksums?</summary><div class="a"><p>Next to each download and in the Discord release posts. Compare the file you have with the published hash before you run it.</p></div></details>
+        </div>
+      </section>
+
+      <section>
+        <h2 id="en-elsewhere" data-toc="Elsewhere"><span class="num">08</span>Elsewhere</h2>
+        <p>The fastest way to reach me is Discord. I read everything; I answer what I can build. Builds, fixes and release notes land there before they land anywhere else.</p>
+        <div class="links">
+          <a class="primary" href="join.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H9l-5 3.5z"/></svg>JOIN THE DISCORD</a>
+          <a href="download.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>DOWNLOADS</a>
+          <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/></svg>HOME</a>
+        </div>
+        <p class="note"><b>NOTE</b> &mdash; Game automation and client modifications can break terms of service. That risk is yours to weigh; the pages here describe what each tool does rather than promising that nothing will happen.</p>
+      </section>
+    </article>
+
+    <article id="doc-th" lang="th" hidden>
+      <section>
+        <h2 id="th-who" data-toc="Winter Leake คือใคร"><span class="num">01</span>Winter Leake คือใคร</h2>
+        <p>ผมชื่อ Winter Leake เป็นนักพัฒนาและเจ้าของ WINTER PROJECT ทุกอย่างบนเว็บนี้ผมทำเองหมด ตั้งแต่ตัว launcher เครื่องมือด้านความปลอดภัย งานฝั่ง Discord ไคลเอนต์ หน้าดาวน์โหลด ไปจนถึงอินเทอร์เฟซขาวดำที่คุณกำลังอ่านอยู่ ไม่มีสตูดิโออยู่ข้างหลัง และไม่มีทีมให้โยนงานต่อ</p>
+        <p>งานของผมแบ่งเป็นสามด้าน <strong>ความปลอดภัย:</strong> ไล่เก็บ RAT, stealer และขยะที่มันทิ้งไว้ <strong>เครื่องมือเกม:</strong> launcher, patch และระบบอัตโนมัติสำหรับไคลเอนต์ที่ผมใช้จริง <strong>เครื่องมืออำนวยความสะดวก:</strong> โปรแกรมเล็ก ๆ ที่ทำให้ Windows ไม่น่ารำคาญเท่าเมื่อเช้า</p>
+        <p>ผมเขียนซอฟต์แวร์แบบที่ผมอยากใช้เอง หนึ่งเครื่องมือทำงานชัดเจนหนึ่งอย่าง หน้าต่างเล็ก ๆ ไม่ต้องสมัครบัญชี ไม่มีทัวร์แนะนำการใช้งาน และไม่มีปุ่มขายของตอนจบ ถ้าโปรแกรมอธิบายตัวเองในหนึ่งบรรทัดไม่ได้ แปลว่ามันยังไม่เสร็จ</p>
+        <p>ผมดูแลคอมมิวนิตี้ Discord ของ WINTER ด้วย เป็นที่ที่บิลด์ใหม่ลงก่อน ใครเจอบั๊กก็แจ้งที่นั่น และคนขอเครื่องมือตัวถัดไป เซิร์ฟเวอร์นั้นคือช่องทางซัพพอร์ตเดียว ไม่มีระบบ ticket และไม่มีอีเมลซัพพอร์ตอยู่ข้างหลัง</p>
+        <p class="quote">&ldquo;เครื่องมือที่ดีต้องเคารพเครื่องที่มันรันอยู่: ทำงานให้จบ ไม่ทิ้งร่องรอย แล้วถอยออกไป&rdquo;</p>
+      </section>
+
+      <section>
+        <h2 id="th-security" data-toc="งานด้านความปลอดภัย"><span class="num">02</span>งานด้านความปลอดภัย</h2>
+        <p><strong>WinSec</strong> คือฝั่งป้องกันของโปรเจกต์ เป็นเครื่องมือ Windows ที่เน้นจัดการ remote-access trojan กับ credential stealer เขียนด้วย Rust ออกมาเป็นไฟล์ไบนารีขนาดกะทัดรัด และทำงานวนอยู่กับสามขั้นตอนง่าย ๆ คือหาให้เจอ เอาออกให้หมด แล้วบอกผู้ใช้ว่าเกิดอะไรขึ้นบ้าง</p>
+        <p>เป้าหมายไม่ใช่หน้าจอเต็มไปด้วยกราฟ คนที่ต้องใช้ WinSec มักรู้อยู่แล้วว่ามีอะไรผิดปกติ พัดลมไม่หยุดหมุน เซสชันหลุด หรือรหัสผ่านใช้ไม่ได้ที่ใดที่หนึ่ง เครื่องมือนี้จึงต้องตอบสามคำถามให้เร็ว: มีอะไรอยู่ในเครื่อง มันคืออะไร และมันแตะอะไรไปบ้าง</p>
+        <p>งานด้านความปลอดภัยกำหนดหน้าตาของเว็บทั้งเว็บด้วย ระบบเข้าร่วม Discord ขอแค่สอง scope และไม่เก็บโปรไฟล์ หน้าดาวน์โหลดแนบ SHA-256 ไว้ทุกบิลด์ และผมไม่เขียนคำว่า "ป้องกันได้ 100%", "ตรวจไม่เจอ" หรือ "ระดับทหาร" ไว้ที่ไหนเลย เพราะสแกนเนอร์ตัวไหนก็สัญญาสิ่งพวกนั้นไม่ได้</p>
+        <p>WinSec ไม่ใช่ตัวแทน antivirus มันจัดการภัยเฉพาะกลุ่ม และปล่อยให้ Windows Defender ทำงานของมันคู่กันไป</p>
+      </section>
+
+      <section>
+        <h2 id="th-games" data-toc="เครื่องมือเกม"><span class="num">03</span>เครื่องมือเกม</h2>
+        <p><strong>WINTER Launcher</strong> คือทางเข้าหลักของไคลเอนต์ ติดตั้ง patch และเปิดเกมให้ เก็บเวอร์ชันเก่าไว้ข้าง ๆ และซ่อมการติดตั้งที่พังได้โดยไม่ต้องลงใหม่ทั้งชุด ไฟล์ที่แพตช์แล้วมีเลขเวอร์ชันและ checksum เหมือนไฟล์อื่นทุกตัวบนเว็บ</p>
+        <p><strong>Auto Chess</strong> คือระบบอัตโนมัติสำหรับไคลเอนต์หมากรุก เล่นแทนคุณทั้งกระดาน ผมพูดตรง ๆ ว่ามันคือ automation และ automation ในเกมออนไลน์มีความเสี่ยงเสมอ บัญชีโดน Flag หรือแบนได้จริง ใช้กับบัญชีที่เสียได้ อย่าใช้กับบัญชีที่คุณรัก</p>
+        <p><strong>Bot Token Login</strong> แคบตามชื่อเลย: ล็อกอินไคลเอนต์บอท Discord ด้วย token โดยไม่ต้องแก้ไฟล์ config เอง หนึ่งงาน หนึ่งหน้าต่าง</p>
+      </section>
+
+      <section>
+        <h2 id="th-utilities" data-toc="เครื่องมืออำนวยความสะดวก"><span class="num">04</span>เครื่องมืออำนวยความสะดวก</h2>
+        <p><strong>WinFy</strong> คือฉบับ Spotify ของชุดเครื่องมือ ทำมาสำหรับคนที่เปิด Spotify ทั้งวันและอยากให้ตัวเล่นบนเดสก์ท็อปทำอะไรได้มากกว่าเดิม หน้าดาวน์โหลดจะบอกว่าบิลด์ปัจจุบันรองรับอะไรบ้าง เพราะหน้านั้นคือแหล่งข้อมูลจริง ไม่ใช่รายการฟีเจอร์ที่ตกยุคไปแล้ว</p>
+        <p><strong>WinHop</strong> ทำให้ OpenCode ใช้งานได้ต่อในโควตาฟรี เมื่อโควตาบอกให้หยุด WinHop จะช่วยให้เอดิเตอร์ยังทำงานอยู่ เซสชันจะได้ไม่จบกลางไฟล์ เป็นตัวช่วยเล็ก ๆ ที่มีงานเดียว และบอกตรง ๆ ว่าทำอะไร</p>
+        <p><strong>Test DDOS</strong> เป็นหน้าทดสอบแบบ static ไม่ใช่เครื่องมือโจมตี มีไว้ให้ตรวจเลย์เอาต์ ลิงก์ และสถานะต่าง ๆ บนหน้าที่ทิ้งได้ ไม่มีอะไรบนเว็บนี้ยิงทราฟฟิกใส่ใคร และผมเลือกที่จะพูดตรง ๆ ดีกว่าปล่อยให้ชื่อไปสื่ออย่างอื่น</p>
+        <p>เครื่องมือที่เหลือก็ใช้กฎเดียวกัน ถ้าต้องอธิบายเป็นย่อหน้าก่อนจะเข้าใจ มันจะถูกตัดให้เหลือน้อยลงจนไม่ต้องอธิบาย</p>
+      </section>
+
+      <section>
+        <h2 id="th-build" data-toc="สร้างอย่างไร"><span class="num">05</span>สร้างอย่างไร</h2>
+        <h3>เทคโนโลยี</h3>
+        <p>Rust สำหรับงานที่ต้องเล็ก เร็ว และพังยาก &mdash; WinSec คือตัวอย่างชัดที่สุด Electron สำหรับงานที่อินเทอร์เฟซคือตัวสินค้า อย่าง launcher และใช้ Windows API ตรง ๆ เมื่อระบบปฏิบัติการแก้ปัญหาไว้แล้ว เพราะการเอาของที่ใช้ได้ไปห่อด้วย abstraction สามชั้นคือทางที่ทำให้เครื่องมือช้า</p>
+        <h3>การปล่อยเวอร์ชัน</h3>
+        <p>ชื่อไฟล์ที่มีเลขเวอร์ชันจะไม่ถูกเขียนทับ WINTER-Setup-2.3.exe จะเป็น 2.3 ตลอดไป และมี .sha256.txt วางข้าง ๆ เมื่อมีบิลด์ใหม่ก็ได้ชื่อใหม่ กฎนี้กินพื้นที่ดิสก์แต่ประหยัดการเถียงกัน เพราะ checksum จะตรงหรือไม่ตรงกับไฟล์ที่คุณโหลดมาก็ได้แค่สองอย่าง</p>
+        <h3>ทำงานในเครื่องก่อน</h3>
+        <p>เครื่องมือทำงานบนเครื่องคุณ ไม่มี telemetry ไม่ต้องมีบัญชี ไม่มีโปรเซสเบื้องหลังที่คอยรายงานว่าเปิดอะไรไว้ ตัวเว็บเองเป็น Cloudflare Worker ที่ไม่มีสคริปต์ติดตามของผมเองและไม่มีฟอนต์จากบุคคลที่สาม</p>
+        <h3>ดีไซน์</h3>
+        <p>ดำ ขาว และฟอนต์ monospace ตระกูลเดียว ลำดับความสำคัญมาจากขนาด น้ำหนัก ระยะห่าง และคอนทราสต์ ไม่ได้มาจากสี เว็บนี้ตั้งใจไม่มีสีเน้น: อะไรสำคัญก็สว่างขึ้น ไม่ใช่เปลี่ยนเป็นสีอื่น และมันโหลดเร็ว ซึ่งก็เป็นฟีเจอร์อย่างหนึ่ง</p>
+      </section>
+
+      <section>
+        <h2 id="th-privacy" data-toc="ความเป็นส่วนตัว"><span class="num">06</span>ความเป็นส่วนตัวและความน่าเชื่อถือ</h2>
+        <p>ปุ่ม Discord บนหน้าแรกพาไปที่ขั้นตอน OAuth2 ไม่ใช่ฟอร์มรหัสผ่าน Discord จะแสดงหน้ายินยอมของมันเองก่อน ระบบขอแค่ <strong>identify</strong> (user id ของคุณ) กับ <strong>guilds.join</strong> (เพิ่มคุณเข้าเซิร์ฟเวอร์นี้เซิร์ฟเวอร์เดียว) เท่านั้น การแลก token เกิดขึ้นบน API worker ตัว user token ถูกใช้ครั้งเดียวเพื่อเข้าร่วมและไม่ถูกเก็บ ไม่มีข้อมูลโปรไฟล์ของคุณถูกบันทึกฝั่งนี้ และคุณออกจากเซิร์ฟเวอร์ได้ตลอดเวลาจาก Discord</p>
+        <p>ถ้าระบบ OAuth ยังไม่พร้อม หน้าจะพาไปที่ลิงก์เชิญปกติแทน ไม่มีฟีเจอร์ไหนบนเว็บที่ต้องใช้บัญชี อีเมล หรือเบอร์โทร</p>
+        <p>สิ่งที่จะไม่เจอที่นี่: จำนวนผู้ใช้ที่แต่งขึ้น รีวิวปลอม นับถอยหลัง หรือข้อความ "จำนวนจำกัด" รวมถึงคำโฆษณาว่าสแกนเนอร์จับได้ทุกอย่าง ถ้าหน้าไหนอ้างตัวเลขโดยไม่มีหลักฐาน ตัวเลขนั้นจะไม่ขึ้นบนหน้า</p>
+      </section>
+
+      <section>
+        <h2 id="th-faq" data-toc="คำถามที่พบบ่อย"><span class="num">07</span>คำถามที่พบบ่อย</h2>
+        <div class="faq">
+          <details><summary>เครื่องมือฟรีไหม?</summary><div class="a"><p>ดาวน์โหลดฟรีทุกตัว บางเครื่องมือต้องใช้คีย์จึงจะรันได้ และบางตัวมีข้อจำกัดที่ความสามารถมากกว่าราคา ไม่มีตรงไหนบนเว็บนี้ขอข้อมูลบัตร</p></div></details>
+          <details><summary>รับฟีเจอร์ที่ขอไหม?</summary><div class="a"><p>รับ ทาง Discord คำขอที่แก้ปัญหาชัดเจนหนึ่งเรื่องจะได้ทำเร็วกว่ารายการสิบข้อ เอาสิ่งที่รำคาญจริงมา ไม่ต้องเอารายการฟีเจอร์</p></div></details>
+          <details><summary>WinSec เป็น antivirus ไหม?</summary><div class="a"><p>ไม่ใช่ มันจัดการ RAT กับ credential stealer โดยเฉพาะ และออกแบบให้ทำงานคู่กับ Windows Defender ไม่ใช่แทนที่</p></div></details>
+          <details><summary>อัปโหลดบิลด์ต่อได้ไหม?</summary><div class="a"><p>แปะลิงก์หน้าดาวน์โหลดแทน ไฟล์ติดตั้งที่ถูกอัปโหลดต่อไม่ใช่ของผม ผมรับประกันให้ไม่ได้ และ checksum บนเว็บนี้จะไม่ตรงกับไฟล์ที่ถูกแก้</p></div></details>
+          <details><summary>ทำไมทุกอย่างขาวดำ?</summary><div class="a"><p>เพราะลำดับความสำคัญควรอยู่ได้โดยไม่ต้องพึ่งสี เพราะอ่านได้ตอนตีสาม และเพราะมันโหลดแค่คำขอเดียว นี่คือการตัดสินใจด้านดีไซน์ ไม่ใช่สไตล์ชีตที่หายไป</p></div></details>
+          <details><summary>checksum อยู่ไหน?</summary><div class="a"><p>ข้าง ๆ ทุกดาวน์โหลดและในโพสต์ปล่อยเวอร์ชันบน Discord เทียบไฟล์ที่คุณมีกับ hash ที่ประกาศไว้ก่อนรัน</p></div></details>
+        </div>
+      </section>
+
+      <section>
+        <h2 id="th-elsewhere" data-toc="ช่องทางอื่น"><span class="num">08</span>ช่องทางอื่น</h2>
+        <p>ทางที่เร็วที่สุดในการติดต่อผมคือ Discord ผมอ่านทุกข้อความ และตอบเฉพาะสิ่งที่ทำได้จริง บิลด์ แพตช์ และบันทึกการปล่อยเวอร์ชันจะลงที่นั่นก่อนที่อื่น</p>
+        <div class="links">
+          <a class="primary" href="join.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H9l-5 3.5z"/></svg>เข้าร่วม DISCORD</a>
+          <a href="download.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>ดาวน์โหลด</a>
+          <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/></svg>หน้าแรก</a>
+        </div>
+        <p class="note"><b>หมายเหตุ</b> &mdash; automation ในเกมและการแก้ไคลเอนต์อาจขัดข้อตกลงการใช้งาน ความเสี่ยงนี้คุณต้องชั่งเอง หน้าเว็บนี้อธิบายว่าแต่ละเครื่องมือทำอะไร ไม่ได้สัญญาว่าจะไม่มีอะไรเกิดขึ้น</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <span>WINTER PROJECT &middot; WINTER LEAKE</span>
+  <span><a href="index.html">Home</a> &middot; <a href="download.html">Downloads</a> &middot; <a href="join.html">Discord</a></span>
+</footer>
+
+<script>
+(function(){
+  var docs={en:document.getElementById('doc-en'),th:document.getElementById('doc-th')};
+  var btns=Array.prototype.slice.call(document.querySelectorAll('.lang button'));
+  var toc=document.getElementById('toc');
+  var tocLabel=document.getElementById('tocLabel');
+  var q=new URLSearchParams(location.search);
+  var saved=null;
+  try{saved=localStorage.getItem('wc_wiki_lang');}catch(e){}
+  var start=q.get('lang')||saved||'en';
+  var links=[];
+  function apply(l,store){
+    if(!docs[l]||l!=='th')l='en';
+    for(var k in docs){docs[k].hidden=(k!==l);}
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===l));});
+    document.documentElement.lang=l;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lang-block]'),function(el){el.hidden=el.getAttribute('data-lang-block')!==l;});
+    tocLabel.textContent=(l==='th'?'ในหน้านี้':'ON THIS PAGE');
+    toc.innerHTML='';
+    links=[];
+    var hs=docs[l].querySelectorAll('h2[id]');
+    Array.prototype.forEach.call(hs,function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.textContent=h.getAttribute('data-toc')||h.textContent;
+      toc.appendChild(a);
+      links.push({a:a,h:h});
+    });
+    if(store){try{localStorage.setItem('wc_wiki_lang',l);}catch(e){}}
+    var u=new URL(location.href);
+    if(l==='en'){u.searchParams.delete('lang');}else{u.searchParams.set('lang',l);}
+    history.replaceState(null,'',u);
+    mark();
+  }
+  function mark(){
+    var best=null;
+    links.forEach(function(it){
+      if(it.h.getBoundingClientRect().top<=140)best=it;
+    });
+    links.forEach(function(it){it.a.classList.toggle('on',it===best);});
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){apply(b.getAttribute('data-lang'),true);});
+  });
+  addEventListener('scroll',mark,{passive:true});
+  apply(start,false);
+})();
+</script>
+</body>
+</html>
