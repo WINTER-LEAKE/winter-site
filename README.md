@@ -5,7 +5,6 @@ Static copy of the WINTER Project website, served by GitHub Pages.
 - `index.html` - interface picker
 - `download.html`, `winfy.html`, `winhop.html`, `auto-chess.html`, `bot-token.html`, `mouse.html` - download pages
 - `wincode.html` - WinCode (OpenCode Edition), coming soon
-- `winexecutor.html` - Winter Executor (Executor Roblox), download
 - `wiki.html` - profile / wiki (TH + EN)
 - `join.html` - Discord invite
 - `404.html` - fallback, same as home
