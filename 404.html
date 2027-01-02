@@ -318,8 +318,8 @@ body{height:auto;min-height:100vh;display:flex;align-items:flex-start;justify-co
 ::-webkit-scrollbar-thumb:hover{background:#3d3d3d}
 .box{margin:auto;max-width:1160px}
 
-/* ===== app grid (WINTER, WINFY, WINHOP, AUTO CHESS, BOT TOKEN LOGIN, MOUSE, WINCODE) ===== */
-.cc{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;justify-content:center;margin:0 auto;width:100%;max-width:1120px}
+/* ===== app grid (WINTER, WINFY, WINHOP, AUTO CHESS, BOT TOKEN LOGIN, MOUSE) ===== */
+.cc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;justify-content:center;margin:0 auto;width:100%;max-width:1120px}
 .cb{width:100%;height:132px;gap:5px;justify-self:center}
 .cb .i img{width:46px;height:46px}
 .cb .i svg{width:38px;height:38px}
@@ -327,8 +327,7 @@ body{height:auto;min-height:100vh;display:flex;align-items:flex-start;justify-co
 .cb .l{height:31px;display:flex;flex-direction:column;justify-content:center;align-items:center;line-height:1.2}
 .cb .s{font-size:9.5px}
 .sub{margin-bottom:22px}
-.cb.lead{grid-column:span 4;width:100%}
-.cb.wide{grid-column:span 2}
+.cb.lead{grid-column:span 3;width:100%}
 @media(min-width:1101px){
   .cb.lead{flex-direction:row;gap:18px;padding:0 22px;text-align:left}
   .cb.lead .i{height:auto}
@@ -342,7 +341,6 @@ body{height:auto;min-height:100vh;display:flex;align-items:flex-start;justify-co
 @media(max-width:1100px){
   .cc{grid-template-columns:repeat(2,minmax(0,1fr));max-width:410px}
   .cb.lead{grid-column:1/-1}
-  .cb.wide{grid-column:1/-1}
 }
 @media(max-width:620px){
   .cc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:360px;width:100%}
@@ -372,8 +370,6 @@ body{height:auto;min-height:100vh;display:flex;align-items:flex-start;justify-co
 .nores[hidden]{display:none}
 .cc.searching{grid-template-columns:repeat(auto-fit,140px);max-width:1080px}
 .cc.searching .cb.lead{grid-column:auto;width:100%}
-.cc.searching .cb.wide{grid-column:auto}
-.cc.searching .cb.wide .l{font-size:12px!important;letter-spacing:1px}
 .cb.hide{display:none}
 .cb.pop{animation:sqpop .22s cubic-bezier(.2,.8,.3,1) both}
 @keyframes sqpop{0%{opacity:.35;transform:scale(.86)}65%{opacity:1;transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
@@ -470,15 +466,6 @@ body{height:auto;min-height:100vh;display:flex;align-items:flex-start;justify-co
       </span>
       <span class="l" style="font-size:16px; line-height:1.2;">𝐖𝐈𝐍𝐓𝐄𝐑<br>𝐌𝐎𝐔𝐒𝐄</span>
       <span class="s" style="font-size:9px; letter-spacing:.5px; white-space:nowrap;">𝐍𝐈𝐆𝐇𝐓 𝐃𝐈𝐀𝐌𝐎𝐍𝐃 𝐖𝐇𝐈𝐓𝐄</span>
-    </button>
-
-    <!-- ○ WINCODE (info page, download not open yet) -->
-    <button class="cb wide" onclick="location.href='wincode.html'" title="WinCode — OpenCode Edition">
-      <span class="i">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="m8.6 8.2-3.8 3.8 3.8 3.8"/><path d="m15.4 8.2 3.8 3.8-3.8 3.8"/><path d="m13.4 6.6-2.8 10.8"/></svg>
-      </span>
-      <span class="l" style="font-size:16px; line-height:1.2;">𝐖𝐈𝐍𝐂𝐎𝐃𝐄</span>
-      <span class="s">𝐎𝐏𝐄𝐍𝐂𝐎𝐃𝐄_𝐄𝐃𝐈𝐓𝐈𝐎𝐍</span>
     </button>
   </div>
   <div class="nores" id="sqnores" hidden>NO_MATCH_FOUND</div>

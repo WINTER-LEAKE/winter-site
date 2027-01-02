@@ -15,13 +15,14 @@ download page.
 | Auto Chess 1.1.1 (`auto-chess.html`) | https://github.com/WINTER-LEAKE/chess-auto | GPL-3.0 (python-chess / Stockfish) |
 | WINTER Client 3.10.7-v2, Bot Token Login (`bot-token.html`) | https://github.com/WINTER-LEAKE/winter-client | GPL-3.0 (fork of aiko-chan-ai/DiscordBotClient) |
 | WINTER Mouse 1.0.0 (`mouse.html`) | https://github.com/WINTER-LEAKE/mouse | MIT (installer/build); cursor art public domain (Night Diamond by 10240rtm, white recolor) |
-| WinCode (`wincode.html`) | No build or download yet | — |
 
 ## Removed from the site
 
 - **WinSec** — removed 2026-12-21 after its source was deleted. `winsec.html`, the home-grid
   tile, the `Winsec.exe` release asset, and its `SHA256SUMS.txt` entry were removed. No
   `WINTER-LEAKE/winsec` repository exists.
+- **WinCode** — removed 2027-01-02. It had no build, download, or release asset;
+  `wincode.html` and the home-grid tile were removed.
 
 The `DiscordBotClient-3.9.3.exe` portable alternative on `bot-token.html` is an upstream
 third-party binary, not a WINTER release; its source is the upstream project.
