@@ -60,5 +60,7 @@ black/white styling (no new badge style, no accent colors).
   All source and license files needed to build the binary are present.
 - WinSec was released before this policy existed; its source was deleted and the app was
   removed from the site on 2026-12-21 (page, tile, release asset and checksum line).
+- **Winter Client (Minecraft)** — `winter-client.html` is a coming-soon page only: no build,
+  download, or release asset is published yet.
 - Global `AGENTS.md` is not edited for this policy (protected by the secret-code gate);
   the rule lives in this document and `README.md`.

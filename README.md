@@ -4,6 +4,7 @@ Static copy of the WINTER Project website, served by GitHub Pages.
 
 - `index.html` - interface picker
 - `download.html`, `winfy.html`, `winhop.html`, `auto-chess.html`, `bot-token.html`, `mouse.html` - download pages
+- `winter-client.html` - Winter Client (Minecraft 1.21.11 Fabric client), coming soon
 - `wiki.html` - profile / wiki (TH + EN)
 - `join.html` - Discord invite
 - `404.html` - fallback, same as home
@@ -21,6 +22,7 @@ Policy: every downloadable WINTER app must have public source code under [WINTER
 - `auto-chess.html` - [chess-auto](https://github.com/WINTER-LEAKE/chess-auto) (GPL-3.0)
 - `bot-token.html` - [winter-client](https://github.com/WINTER-LEAKE/winter-client) (GPL-3.0)
 - `mouse.html` - [mouse](https://github.com/WINTER-LEAKE/mouse) (MIT installer, public-domain cursor art)
+- `winter-client.html` - coming soon, no build or download yet
 - WinSec was removed from the site (page, home tile, release asset); its source was deleted.
 - WinCode was removed from the site (page, home tile); it had no build or download.
 
